@@ -24,6 +24,10 @@ public class Utente {
 	@Column(length=16, nullable=false, unique=true)
 	private String cf;
 	
+	@OneToOne
+	@JoinColumn(name="idAccount", referencedColumnName="id")
+	private Account account;
+	
 	
 	public int getId() {
 		return id;
